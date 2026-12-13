@@ -1,6 +1,6 @@
 # claude-skills
 
-Коллекция скиллов для Claude Code, разложенная по категориям (106 скиллов).
+Коллекция скиллов для Claude Code, разложенная по категориям (107 скиллов).
 
 ## 🎨 Дизайн и UI/UX — `design/`
 | Скилл | Для чего |
@@ -115,6 +115,7 @@
 | **site-architecture** | Структура сайта: иерархия страниц, навигация, URL, внутренняя перелинковка. |
 | **link-building** | Получение обратных ссылок и упоминаний для роста в поиске и в ответах ИИ. |
 | **aso** | Оптимизация страницы приложения в App Store и Google Play. |
+| **personal-seo-articles** | Личный скилл: пишет и оптимизирует SEO-статьи по правилам Google (spam policies, helpful content, E-E-A-T). Шаблоны 8 типов статей, бриф, чек-лист, линтер и хуки для Claude Code. |
 
 ## 💻 Разработка и безопасность — `development/`
 | Скилл | Для чего |
@@ -191,4 +192,4 @@
 
 Некоторые из этих скиллов (`code-review`, `to-spec`, `to-tickets`, `triage`, `wayfinder`) ссылаются на команду `/setup-matt-pocock-skills`, которая в этот репозиторий не входит. Без неё трекер задач и метки нужно настраивать вручную.
 
-Маркетинговые скиллы в `marketing/` и `seo/` (кроме `seo` и `humanizer-zh`), а также `video-media/video` и `video-media/image` взяты из [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) (MIT). `impeccable` взят из [pbakaus/impeccable](https://github.com/pbakaus/impeccable) (Apache-2.0), а `design-taste-frontend` из [leonxlnx/taste-skill](https://github.com/leonxlnx/taste-skill) (MIT).
+Маркетинговые скиллы в `marketing/` и `seo/` (кроме `seo`, `personal-seo-articles` и `humanizer-zh`), а также `video-media/video` и `video-media/image` взяты из [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) (MIT). `impeccable` взят из [pbakaus/impeccable](https://github.com/pbakaus/impeccable) (Apache-2.0), а `design-taste-frontend` из [leonxlnx/taste-skill](https://github.com/leonxlnx/taste-skill) (MIT).
