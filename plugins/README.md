@@ -37,3 +37,14 @@
 | Плагин | Для чего |
 |---|---|
 | [slack-by-salesforce](collaboration/slack-by-salesforce.md) | Поиск, дайджесты и сообщения в Slack. |
+
+## ⭐ Рекомендованные, не установлены — `recommended/`
+Ставить под конкретную задачу, а не все сразу.
+
+| Плагин | Для чего |
+|---|---|
+| [superpowers](recommended/superpowers.md) | Процесс разработки: план, TDD, субагенты. |
+| [understand-anything](recommended/understand-anything.md) | Интерактивный граф большого проекта. |
+| [claude-mem](recommended/claude-mem.md) | Память между сессиями. |
+| [archify](recommended/archify.md) | Схемы архитектуры и процессов. |
+| [last30days](recommended/last30days.md) | Свежие обсуждения темы из соцсетей. |
