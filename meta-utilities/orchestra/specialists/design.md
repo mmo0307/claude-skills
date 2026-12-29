@@ -16,6 +16,8 @@ companions: [frontend-design, ui-ux-pro-max, motion-design, review-animations]
 | Every design task and review | [ux-motion-principles.md](../references/design/ux-motion-principles.md): the 20 principles |
 | A number, counter, price, score, timer, or metric changes on screen | [number-motion.md](../references/design/number-motion.md): 36 patterns |
 | Forms, buttons, sheets, dialogs, navigation, tables, search, loading, empty or error states | [interface-patterns.md](../references/design/interface-patterns.md): which pattern to choose and how it breaks |
+| Website, landing, or shop page: first screen, blocks, product cards, copy, type, colour | [website-craft.md](../references/design/website-craft.md): what makes a page clear and convincing |
+| Micro-interactions, screen transitions, bulk editing, dashboards, tariffs, configurators | [component-details.md](../references/design/component-details.md): how components behave in detail |
 | Landing page, case study, product demo, or feature tour | [showcase-motion.md](../references/design/showcase-motion.md): animation techniques for explaining a product |
 
 ## Work
