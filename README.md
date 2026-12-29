@@ -1,6 +1,6 @@
 # claude-skills
 
-Коллекция скиллов для Claude Code, разложенная по категориям (120 скиллов).
+Коллекция скиллов для Claude Code, разложенная по категориям (124 скилла).
 
 ## 🎨 Дизайн и UI/UX — `design/`
 | Скилл | Для чего |
@@ -12,6 +12,9 @@
 | **algorithmic-art** | Генеративное искусство на p5.js: flow fields, частицы, seeded-рандом, интерактивные параметры. |
 | **impeccable** | Дизайн-директор для фронтенда: проектирование, ревью, полировка и «закалка» интерфейсов (сайты, дашборды, формы, мобильные экраны). Ловит шаблонный «ИИ-дизайн». |
 | **design-taste-frontend** | Арт-дирекшн для сайтов и лендингов (taste-skill v2): готовые направления из библиотеки (композиция, шрифты, палитры, секции), строгий «анти-слоп» стиль и проверка скриншотов в браузере. |
+| **ui-states** | Состояния, о которых забывают: пусто, загрузка, ошибка, офлайн, длинный текст, нет прав. |
+| **ui-from-screenshot** | Вёрстка по скриншоту или макету из компонентов проекта, затем сверка с оригиналом. |
+| **design-md** | Собирает `DESIGN.md` из того, что реально есть в проекте: цвета, шрифты, отступы, компоненты. |
 
 ## 🎬 Анимация и motion — `animation/`
 | Скилл | Для чего |
@@ -27,6 +30,7 @@
 | **gsap-utils** | Хелперы `gsap.utils`: clamp, mapRange, snap, random, wrap, pipe и др. |
 | **gsap-performance** | Оптимизация анимаций: transforms, will-change, батчинг, борьба с лагами и 60fps. |
 | **slack-gif-creator** | Анимированные GIF, оптимизированные под лимиты Slack. |
+| **awesome-ui-interactions** | Подбирает микровзаимодействия (кнопки, меню, поля, загрузка) из каталога на 1001 пример и переносит их в твой стек. Примеры читает с GitHub. |
 
 ## 🎥 Видео и медиа — `video-media/`
 | Скилл | Для чего |
@@ -201,7 +205,7 @@
 | **setup-matt-pocock-skills** | Настройка репозитория под этот набор: трекер задач, метки триажа, расположение документации. Запускается один раз перед остальными. |
 
 ## 🔌 Плагины — `plugins/`
-Описания установленных плагинов (14 штук: разработка, дизайн, маркетинг, данные и финансы, коммуникации) с командами установки, плюс 5 рекомендованных, но не установленных: [plugins/README.md](plugins/README.md).
+Описания установленных плагинов (14 штук: разработка, дизайн, маркетинг, данные и финансы, коммуникации) с командами установки, плюс 7 рекомендованных, но не установленных: [plugins/README.md](plugins/README.md).
 
 ## Источники и благодарности
 
@@ -222,5 +226,8 @@
 | `karpathy-guidelines` | [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | `2c60614` | MIT (указана в README, отдельного файла лицензии у автора нет) |
 | `graphify` | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | `1ecd1cd` | Apache-2.0, часть кода MIT (см. `NOTICE`) |
 | `mcp-builder` | [anthropics/skills](https://github.com/anthropics/skills) | `719bc4d` | Apache-2.0 |
+| `ui-states`, `ui-from-screenshot`, `design-md` | [uxkin/agent](https://github.com/uxkin/agent) | `c942569` | MIT |
 
 `trading-backtest` собран для этого репозитория: `SKILL.md` написан заново, файлы в `references/` адаптированы из [RitOnchain/awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading) (коммит `4c1ddb2`, CC BY 4.0).
+
+`awesome-ui-interactions` взят из [shifulegend/awesome-ui-interactions](https://github.com/shifulegend/awesome-ui-interactions) (MIT). Одно изменение: ссылка на примеры закреплена за коммитом `4009404` вместо `main`, чтобы содержимое не менялось без проверки.

@@ -48,3 +48,5 @@
 | [claude-mem](recommended/claude-mem.md) | Память между сессиями. |
 | [archify](recommended/archify.md) | Схемы архитектуры и процессов. |
 | [last30days](recommended/last30days.md) | Свежие обсуждения темы из соцсетей. |
+| [superdesign](recommended/superdesign.md) | Варианты дизайна на холсте, нужен аккаунт. |
+| [ui-craft](recommended/ui-craft.md) | Скилл для мобильного UI, около 390 МБ. |
