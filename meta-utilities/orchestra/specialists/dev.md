@@ -8,6 +8,14 @@ companions: [tdd, diagnosing-bugs, vercel:react-best-practices, sql-queries]
 
 **Owns:** working code that solves the stated problem in the style of the project.
 
+## Read when relevant
+
+| When | File |
+|---|---|
+| Building or launching a public site; adding forms, sign-up, payments, analytics, cookies, or email | [site-compliance.md](../references/dev/site-compliance.md): 20 legal and accessibility checks |
+
+## Work
+
 1. Read the surrounding code and project instructions first. Reuse what is there.
 2. For a bug, reproduce it and find the cause before changing anything.
 3. Make the smallest change that fully solves the task. No unrelated cleanup, no speculative options.
