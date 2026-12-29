@@ -1,6 +1,6 @@
 # claude-skills
 
-Коллекция скиллов для Claude Code, разложенная по категориям (119 скиллов).
+Коллекция скиллов для Claude Code, разложенная по категориям (120 скиллов).
 
 ## 🎨 Дизайн и UI/UX — `design/`
 | Скилл | Для чего |
@@ -137,6 +137,7 @@
 |---|---|
 | **docx** | Создание, чтение и редактирование Word-документов (`.docx`, `.dotx`): оглавления, колонтитулы, правки, комментарии. |
 | **dcf-model** | DCF-модель оценки компании: данные из SEC, прогнозы cash flow, WACC, анализ чувствительности, выгрузка в Excel. |
+| **trading-backtest** | Честная проверка торговых идей: спецификация, бэктест, поиск ошибок и переобучения. Для исследований, сделки не совершает. |
 
 ## 💼 Карьера и поиск работы — `career/`
 | Скилл | Для чего |
@@ -221,3 +222,5 @@
 | `karpathy-guidelines` | [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | `2c60614` | MIT (указана в README, отдельного файла лицензии у автора нет) |
 | `graphify` | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | `1ecd1cd` | Apache-2.0, часть кода MIT (см. `NOTICE`) |
 | `mcp-builder` | [anthropics/skills](https://github.com/anthropics/skills) | `719bc4d` | Apache-2.0 |
+
+`trading-backtest` собран для этого репозитория: `SKILL.md` написан заново, файлы в `references/` адаптированы из [RitOnchain/awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading) (коммит `4c1ddb2`, CC BY 4.0).
